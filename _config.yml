@@ -1,0 +1,17 @@
+title: 龙泉刀剑与青瓷
+description: 传承千年铸剑技艺，弘扬青瓷文化
+baseurl: ""
+url: ""
+lang: zh-CN
+
+collections:
+  swords:
+    output: true
+  celadon:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

@@ -1,0 +1,55 @@
+---
+layout: default
+title: 青瓷展厅
+---
+
+<section class="page-header">
+  <h1>龙泉青瓷</h1>
+  <p>青如玉 · 薄如纸 · 声如磬</p>
+</section>
+
+<section class="product-grid">
+  {% for item in site.celadon %}
+  <article class="product-card">
+    <div class="product-image">{{ item.icon }}</div>
+    <div class="product-content">
+      <h3>{{ item.title }}</h3>
+      <p class="description">{{ item.description }}</p>
+      <p class="price">{{ item.price }}</p>
+    </div>
+  </article>
+  {% endfor %}
+
+  <article class="product-card">
+    <div class="product-image" style="background: linear-gradient(135deg, #4A7C59, #2D5A3D);">🏺</div>
+    <div class="product-content">
+      <h3>梅子青茶具套装</h3>
+      <p class="description">经典梅子青色，釉面莹润，适合品茗收藏。</p>
+      <p class="price">价格面议</p>
+    </div>
+  </article>
+
+  <article class="product-card">
+    <div class="product-image" style="background: linear-gradient(135deg, #4A7C59, #2D5A3D);">🍵</div>
+    <div class="product-content">
+      <h3>青瓷茶杯</h3>
+      <p class="description">小巧精致，釉色淡雅，杯壁薄透光。</p>
+      <p class="price">价格面议</p>
+    </div>
+  </article>
+
+  <article class="product-card">
+    <div class="product-image" style="background: linear-gradient(135deg, #4A7C59, #2D5A3D);">瓶</div>
+    <div class="product-content">
+      <h3>青瓷花瓶</h3>
+      <p class="description">大器天成，线条优美，陈设佳品。</p>
+      <p class="price">价格面议</p>
+    </div>
+  </article>
+</section>
+
+<section style="margin-top: 4rem; padding: 2rem; background: var(--color-light); border-radius: 8px; text-align: center;">
+  <h3 style="color: var(--color-primary); margin-bottom: 1rem;">定制服务</h3>
+  <p style="margin-bottom: 1rem;">接受各类青瓷定制，包括茶具、香具、摆件等</p>
+  <p>📧 联系邮箱获取报价：contact@longquan.example</p>
+</section>

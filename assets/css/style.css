@@ -1,0 +1,266 @@
+/* 龙泉刀剑与青瓷 - 中国风样式 */
+
+:root {
+  --color-primary: #8B0000;      /* 朱红 */
+  --color-secondary: #2F4F4F;    /* 青灰 */
+  --color-accent: #D4AF37;       /* 金色 */
+  --color-bg: #FDF5E6;           /* 米白 */
+  --color-text: #1A1A1A;
+  --color-light: #FAF0E6;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Serif SC', serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+/* 页头 */
+.site-header {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #5C0000 100%);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 20px rgba(139, 0, 0, 0.3);
+}
+
+.main-nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 2.5rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: var(--color-light);
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s;
+}
+
+.nav-links a:hover {
+  background: var(--color-accent);
+  color: var(--color-primary);
+}
+
+/* 主内容 */
+.site-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  min-height: 60vh;
+}
+
+/* 首页横幅 */
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to bottom, var(--color-light), var(--color-bg));
+  border-bottom: 3px solid var(--color-accent);
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 3.5rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+  letter-spacing: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.3rem;
+  color: var(--color-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 分类卡片 */
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.category-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid var(--color-accent);
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(139, 0, 0, 0.2);
+}
+
+.category-card .card-image {
+  height: 200px;
+  background: linear-gradient(135deg, var(--color-secondary), #1a3a3a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.category-card .card-content {
+  padding: 1.5rem;
+}
+
+.category-card h3 {
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 1.8rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.category-card .btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 2rem;
+  background: var(--color-primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.category-card .btn:hover {
+  background: #5C0000;
+}
+
+/* 内容页面 */
+.page-header {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-bottom: 2px solid var(--color-accent);
+  margin-bottom: 3rem;
+}
+
+.page-header h1 {
+  font-family: 'ZCOOL XiaoWei', serif;
+  font-size: 2.8rem;
+  color: var(--color-primary);
+  letter-spacing: 0.3rem;
+}
+
+/* 产品展示 */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  border: 1px solid #e0e0e0;
+}
+
+.product-card .product-image {
+  height: 220px;
+  background: linear-gradient(135deg, #2F4F4F, #1a3a3a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+}
+
+.product-card .product-content {
+  padding: 1.5rem;
+}
+
+.product-card h3 {
+  font-size: 1.3rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.product-card .price {
+  font-size: 1.4rem;
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+.product-card .description {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0.5rem 0;
+}
+
+/* 页脚 */
+.site-footer {
+  background: linear-gradient(135deg, #1a1a1a, #2F4F4F);
+  color: var(--color-light);
+  padding: 3rem 2rem 1rem;
+  margin-top: 4rem;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-section h3 {
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+  font-family: 'ZCOOL XiaoWei', serif;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1.5rem;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .main-nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .nav-links {
+    gap: 1rem;
+  }
+}

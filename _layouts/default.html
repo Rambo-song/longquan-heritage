@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="main-nav">
+      <a href="/" class="logo">龙泉</a>
+      <ul class="nav-links">
+        <li><a href="/">首页</a></li>
+        <li><a href="/swords/">刀剑</a></li>
+        <li><a href="/celadon/">青瓷</a></li>
+        <li><a href="/about/">关于</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>龙泉刀剑</h3>
+        <p>千年铸剑技艺，一刃入魂</p>
+      </div>
+      <div class="footer-section">
+        <h3>龙泉青瓷</h3>
+        <p>青如玉、薄如纸、声如磬</p>
+      </div>
+      <div class="footer-section">
+        <h3>联系方式</h3>
+        <p>邮箱: contact@longquan.example</p>
+        <p>微信: LongQuanCraft</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 龙泉刀剑与青瓷. 传承千年文化.</p>
+    </div>
+  </footer>
+</body>
+</html>

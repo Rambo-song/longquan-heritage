@@ -1,0 +1,55 @@
+---
+layout: default
+title: 刀剑展厅
+---
+
+<section class="page-header">
+  <h1>龙泉刀剑</h1>
+  <p>千锤百炼 · 一刃入魂</p>
+</section>
+
+<section class="product-grid">
+  {% for sword in site.swords %}
+  <article class="product-card">
+    <div class="product-image">{{ sword.icon }}</div>
+    <div class="product-content">
+      <h3>{{ sword.title }}</h3>
+      <p class="description">{{ sword.description }}</p>
+      <p class="price">{{ sword.price }}</p>
+    </div>
+  </article>
+  {% endfor %}
+
+  <article class="product-card">
+    <div class="product-image">⚔️</div>
+    <div class="product-content">
+      <h3>示例刀剑</h3>
+      <p class="description">传统工艺锻造，剑身纹理如流水，适合收藏与展示。</p>
+      <p class="price">价格面议</p>
+    </div>
+  </article>
+
+  <article class="product-card">
+    <div class="product-image">🗡️</div>
+    <div class="product-content">
+      <h3>太极剑</h3>
+      <p class="description">剑身轻盈，平衡度极佳，专为传统武术设计。</p>
+      <p class="price">价格面议</p>
+    </div>
+  </article>
+
+  <article class="product-card">
+    <div class="product-image">🔪</div>
+    <div class="product-content">
+      <h3>唐刀</h3>
+      <p class="description">直刃设计，威严庄重，还原盛唐风貌。</p>
+      <p class="price">价格面议</p>
+    </div>
+  </article>
+</section>
+
+<section style="margin-top: 4rem; padding: 2rem; background: var(--color-light); border-radius: 8px; text-align: center;">
+  <h3 style="color: var(--color-primary); margin-bottom: 1rem;">定制服务</h3>
+  <p style="margin-bottom: 1rem;">提供私人定制服务，可根据您的需求打造专属刀剑</p>
+  <p>📧 联系邮箱获取报价：contact@longquan.example</p>
+</section>
